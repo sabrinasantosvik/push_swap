@@ -6,7 +6,9 @@ CFLAGS = -Wall -Wextra -Werror -I includes -I libft
 DIR_LIBFT = libft
 LIBFT = $(DIR_LIBFT)/libft.a
 
-SRC = src/main.c
+SRC = src/main.c \
+		src/stack_utils.c
+
 OBJS = $(SRC:.c=.o)
 
 all: $(NAME)
