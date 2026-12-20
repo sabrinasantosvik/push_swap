@@ -6,7 +6,7 @@
 /*   By: lteodoro <lteodoro@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:04:08 by lteodoro          #+#    #+#             */
-/*   Updated: 2026/12/18 18:17:44 by lteodoro         ###   ########.fr       */
+/*   Updated: 2026/12/20 16:12:56 by lteodoro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,12 +60,19 @@ typedef struct s_bench
 	int			rrr;
 }	t_bench;
 
-/* ------------------- FUNCTIONS ------------------- */
+/* ------------------- FUNCTIONS - BASE ------------------- */
 
 t_no	*create(int num);
 void	add_bottom(t_stack *stack, t_no *new);
 void	indexing(t_stack *a);
 void	free_stack(t_stack *stack);
 void	error_exit(t_stack *a, t_stack *b, char **arg_split);
+
+/* ------------------- OPERATIONS ------------------- */
+
+void	ra(t_stack *stack, t_bench *bench);
+void	rb(t_stack *stack, t_bench *bench);
+void	rra(t_stack *stack, t_bench *bench);
+void	rrb(t_stack *stack, t_bench *bench);
 
 #endif
