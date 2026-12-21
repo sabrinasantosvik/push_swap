@@ -6,7 +6,7 @@
 /*   By: lteodoro <lteodoro@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 15:47:38 by lteodoro          #+#    #+#             */
-/*   Updated: 2026/12/20 16:10:08 by lteodoro         ###   ########.fr       */
+/*   Updated: 2026/12/21 13:39:44 by lteodoro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,5 +57,22 @@ void	rrb(t_stack *stack, t_bench *bench)
 	{
 		bench->total_op++;
 		bench->rrb++;
+	}
+}
+
+void	rrr(t_stack *stack_a, t_stack *stack_b, t_bench *bench)
+{
+	int	ret_a;
+	int	ret_b;
+
+	ret_a = reverse_rotate(stack_a);
+	ret_b = reverse_rotate(stack_b);
+	if (ret_a == 0 && ret_b == 0)
+		return ;
+	write(1, "rrr\n", 4);
+	if (bench)
+	{
+		bench->total_op++;
+		bench->rrr++;
 	}
 }
