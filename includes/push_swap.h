@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lteodoro <lteodoro@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: sabrinsa <sabrinsa@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/18 14:04:08 by lteodoro          #+#    #+#             */
-/*   Updated: 2026/12/18 18:17:44 by lteodoro         ###   ########.fr       */
+/*   Created: 2026/12/18 14:04:08 by sabrinsa          #+#    #+#             */
+/*   Updated: 2026/12/19 21:03:06 by sabrinsa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define PUSH_SWAP_H
 
 # include "libft.h"
+# include <stdbool.h>
 # include <stdlib.h>
 # include <unistd.h>
 # include <limits.h>
@@ -67,5 +68,7 @@ void	add_bottom(t_stack *stack, t_no *new);
 void	indexing(t_stack *a);
 void	free_stack(t_stack *stack);
 void	error_exit(t_stack *a, t_stack *b, char **arg_split);
+bool flags_validation(char **av);
+int	ft_atoi_valide(const char *n);
 
 #endif
