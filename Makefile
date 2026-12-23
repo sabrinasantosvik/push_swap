@@ -7,10 +7,13 @@ DIR_LIBFT = libft
 LIBFT = $(DIR_LIBFT)/libft.a
 
 SRC = src/main.c \
-		src/stack_utils.c \
+		src/utils/stack_utils.c \
 		src/operations/rotate.c \
 		src/operations/rev_rotate.c \
-		src/benchmark/bench.c
+		src/operations/swap.c \
+		src/operations/push.c \
+		src/benchmark/bench.c \
+		src/metrics.c
 
 OBJS = $(SRC:.c=.o)
 

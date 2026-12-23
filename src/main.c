@@ -6,7 +6,7 @@
 /*   By: lteodoro <lteodoro@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 21:00:53 by lteodoro          #+#    #+#             */
-/*   Updated: 2026/12/21 17:16:16 by lteodoro         ###   ########.fr       */
+/*   Updated: 2026/12/22 17:52:54 by lteodoro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 int	main(void)
 {
 	t_stack	stack;
-	t_no	*current;
+	//t_no	*current;
 	t_bench	bench;
 
 	stack.top = NULL;
@@ -28,31 +28,22 @@ int	main(void)
 	add_bottom(&stack, create(4));
 	add_bottom(&stack, create(5));
 	indexing(&stack);
-	
-	ra(&stack, &bench);
-	write(1, "\n", 1);
-	ft_printf("TOP: %i\n", stack.top->value);
-	ft_printf("BOTTOM: %i\n", stack.bottom->value);
-	current = stack.top;
-	while (current != NULL)
-	{
-		ft_printf("[%i]: %i\n", current->index, current->value);
-		current = current->next;
-	}
 
-	rrb(&stack, &bench);
-	write(1, "\n", 1);
-	ft_printf("TOP: %i\n", stack.top->value);
-	ft_printf("BOTTOM: %i\n", stack.bottom->value);
-	current = stack.top;
-	while (current != NULL)
-	{
-		ft_printf("[%i]: %i\n", current->index, current->value);
-		current = current->next;
-	}
+	// ra(&stack, &bench);
+	// write(1, "\n", 1);
+	// ft_printf("TOP: %i\n", stack.top->value);
+	// ft_printf("BOTTOM: %i\n", stack.bottom->value);
+	// current = stack.top;
+	// while (current != NULL)
+	// {
+	// 	ft_printf("[%i]: %i\n", current->index, current->value);
+	// 	current = current->next;
+	// }
+	
+	ft_printf("is sorted?: %i\n", is_sorted(&stack));
 	
 	ft_bzero(&bench, sizeof(t_bench)); //ir no topo da main
-	bench.disorder = 0.2;
+	bench.disorder = disorder(&stack);
 	bench.flag = 1;
 	bench.total_op = 13;
 	bench.strategy = ADAPTIVE;

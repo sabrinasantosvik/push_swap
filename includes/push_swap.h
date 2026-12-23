@@ -6,7 +6,7 @@
 /*   By: lteodoro <lteodoro@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:04:08 by lteodoro          #+#    #+#             */
-/*   Updated: 2026/12/21 19:42:08 by lteodoro         ###   ########.fr       */
+/*   Updated: 2026/12/22 17:59:31 by lteodoro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,7 +60,7 @@ typedef struct s_bench
 	int			rrr;
 }	t_bench;
 
-/* ------------------- FUNCTIONS-BASE ------------------- */
+/* ------------------- FUNCTIONS-UTILS ------------------- */
 
 t_no	*create(int num);
 void	add_bottom(t_stack *stack, t_no *new);
@@ -70,6 +70,11 @@ void	error_exit(t_stack *a, t_stack *b, char **arg_split);
 
 /* ------------------- OPERATIONS ------------------- */
 
+void	sa(t_stack *stack, t_bench *bench);
+void	sb(t_stack *stack, t_bench *bench);
+void	ss(t_stack *stack_a, t_stack *stack_b, t_bench *bench);
+void	pa(t_stack *stack_a, t_stack *stack_b, t_bench *bench);
+void	pb(t_stack *stack_a, t_stack *stack_b, t_bench *bench);
 void	ra(t_stack *stack, t_bench *bench);
 void	rb(t_stack *stack, t_bench *bench);
 void	rr(t_stack *stack_a, t_stack *stack_b, t_bench *bench);
@@ -80,5 +85,10 @@ void	rrr(t_stack *stack_a, t_stack *stack_b, t_bench *bench);
 /* ------------------- BENCHMARK ------------------- */
 
 void	bench_report(t_bench *bench);
+
+/* ------------------- METRICS ------------------- */
+
+int	is_sorted(t_stack *stack);
+double	disorder(t_stack *stack);
 
 #endif
