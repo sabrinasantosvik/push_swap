@@ -6,7 +6,7 @@
 /*   By: lteodoro <lteodoro@student.42lisboa.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:04:08 by lteodoro          #+#    #+#             */
-/*   Updated: 2026/12/23 12:50:58 by lteodoro         ###   ########.fr       */
+/*   Updated: 2026/12/29 19:40:44 by lteodoro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
 # include <stdlib.h>
 # include <unistd.h>
 # include <limits.h>
+# include <stdbool.h>
 
 /* ------------------- STRUCTS ------------------- */
 typedef struct s_no
