@@ -13,7 +13,8 @@ SRC = src/main.c \
 		src/operations/swap.c \
 		src/operations/push.c \
 		src/benchmark/bench.c \
-		src/metrics.c
+		src/metrics.c \
+		src/sorts/smalls_sorts.c 
 
 OBJS = $(SRC:.c=.o)
 
